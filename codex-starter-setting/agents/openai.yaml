@@ -1,0 +1,8 @@
+interface:
+  display_name: "Codex Starter Setting"
+  short_description: "Codex workspace rules and project SOP"
+  default_prompt: "Use $codex-starter-setting to set up a disciplined Codex workspace with project folders, AGENTS.md rules, logs, validation, and automation delivery checks."
+
+policy:
+  allow_implicit_invocation: true
+
